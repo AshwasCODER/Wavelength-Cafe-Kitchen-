@@ -1,0 +1,6 @@
+{
+  "name": "Wavelength Cafe & Kitchen",
+  "description": "A highly responsive, premium, and fully functional professional website for Wavelength Cafe & Kitchen in Guwahati, featuring a dynamic digital menu, real-time table reservations, a cart order system, and a live customer reviews hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
